@@ -269,7 +269,7 @@
     <div class="splash-petals" id="splashPetals"></div>
 
     <div class="splash-inner">
-      <div class="splash-pill">🌹✨  استقبال ضيوفنا الكرام ✨🌹</div>
+      <div class="splash-pill">🌹✨ حفلة استقبال خاصة بضيوفنا الكرام ✨🌹</div>
     </div>
 
     <div class="splash-inner splash-center">
@@ -352,7 +352,7 @@
       <span>معلوماتنا</span>
     </button>
   </nav>
-    <script>
+  <script>
     const ORDER_WHATSAPP = "963954812178";
 
     const CATEGORIES = [
@@ -443,7 +443,7 @@
       { id: 43, cat: "business", title: "بوسترات العروض والأسعار داخل المحل", desc: "تصميم لوحات إعلانية مقاس A4 أو A3 لعرض الأسعار والخصومات أو تعليمات الدفع عبر شام كاش.", price: "100", unit: "ل.س جديدة", img: IMG.poster },
       { id: 44, cat: "business", title: "بطاقات المواعيد والمتابعة (Appointment Cards)", desc: "بطاقات صغيرة للعيادات الطبية وعيادات الأسنان والمراكز لتسجيل موعد المريض القادم.", price: "100", unit: "ل.س جديدة", img: IMG.clinic }
     ];
-        let activeCat = "all";
+    let activeCat = "all";
 
     function enterCatalog() {
       document.getElementById("welcomeSplash").classList.add("entered");
@@ -544,5 +544,3 @@
   </script>
 </body>
 </html>
-
-  
